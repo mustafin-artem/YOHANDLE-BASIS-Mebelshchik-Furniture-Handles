@@ -1,5 +1,7 @@
 # Мебельные ручки YOHANDLE для БАЗИС-Мебельщик — библиотека F3D
 
+[Подбор по артикулу и межцентровому расстоянию](https://mustafin-artem.github.io/YOHANDLE-3ds-Max-Furniture-Handles/select.html) · [JSON для конструкторов](https://mustafin-artem.github.io/YOHANDLE-3ds-Max-Furniture-Handles/handles.v1.json)
+
 Скачать бесплатно 268 файлов F3D мебельных ручек YOHANDLE для БАЗИС-Мебельщик. 26 коллекций, инструкция, текстуры и XML для проектирования мебели.
 
 Распакуй [общие ресурсы](https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Common-Furniture-Handles-BASIS-Mebelshchik.zip) и архивы коллекций в одну папку. В комплекте есть инструкция, текстуры и XML для полной библиотеки из 268 файлов. При частичной установке в XML могут быть ссылки на отсутствующие модели. F3D предназначены для БАЗИС-Мебельщик. Размеры в именах не всегда означают межосевое расстояние.

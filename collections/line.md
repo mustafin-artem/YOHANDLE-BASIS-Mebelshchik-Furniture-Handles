@@ -1,5 +1,9 @@
 # YOHANDLE Line — Мебельные ручки для БАЗИС-Мебельщик · F3D
 
+![YOHANDLE Line · превью коллекции](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/docs/previews/Line.jpg)
+
+[BLENDER-STL ZIP](https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/main/formats/YOHANDLE-Line-Blender-STL.zip) · Только визуализация / Verify scale · [Подробнее](https://github.com/mustafin-artem/YOHANDLE-3ds-Max-Furniture-Handles/tree/main/formats)
+
 21 F3D · [Скачать ZIP / Download](https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/releases/download/v1.0.0/YOHANDLE-Line-Furniture-Handles-BASIS-Mebelshchik.zip)
 
 Распакуйте ZIP и откройте **00-YOHANDLE.html** для перехода к фотографиям и ценам. / Open **00-YOHANDLE.html** in your browser for the catalog link.
