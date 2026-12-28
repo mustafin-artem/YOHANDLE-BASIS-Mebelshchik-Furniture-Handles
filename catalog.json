@@ -1,0 +1,539 @@
+{
+  "brand": "YOHANDLE",
+  "title": "Мебельные ручки YOHANDLE для БАЗИС-Мебельщик — библиотека F3D",
+  "description": "Скачать бесплатно 268 файлов F3D мебельных ручек YOHANDLE для БАЗИС-Мебельщик. 26 коллекций, инструкция, текстуры и XML для проектирования мебели.",
+  "format": "BASIS-Mebelshchik",
+  "collections": [
+    {
+      "collection": "Adelin",
+      "title": "YOHANDLE Adelin — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "7 F3D",
+      "archive": "assets/YOHANDLE-Adelin-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка 25мм латунь - Adelin.f3d",
+        "Ручка-кнопка 28мм латунь - Adelin.f3d",
+        "Ручка-кнопка 28мм латунь - Adelin_Ade28B.f3d",
+        "Ручка-рейлинг 128мм латунь - Adelin.f3d",
+        "Ручка-рейлинг 160мм латунь - Adelin.f3d",
+        "Ручка-рейлинг 224мм латунь - Adelin.f3d",
+        "Ручка-рейлинг 96мм латунь - Adelin.f3d"
+      ],
+      "sha256": "65a856ad85fd75ce5fc6bd7639b8bc007059431cd061aba6125b8748fd579ab2",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Adelin-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Antiq",
+      "title": "YOHANDLE Antiq — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "8 F3D",
+      "archive": "assets/YOHANDLE-Antiq-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка кнопка 32мм - Antiq Bronze.f3d",
+        "Ручка кнопка 32мм - Antiq Silver.f3d",
+        "Ручка скоба 128мм - Antiq Bronze.f3d",
+        "Ручка скоба 128мм - Antiq Silver.f3d",
+        "Ручка скоба 160мм - Antiq Bronze.f3d",
+        "Ручка скоба 160мм - Antiq Silver.f3d",
+        "Ручка скоба 96мм - Antiq Bronze.f3d",
+        "Ручка скоба 96мм - Antiq Silver.f3d"
+      ],
+      "sha256": "4e0c6c13394d35408c495016508a0c3a6a5e7fdae32e817578b4b351dbcf9086",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Antiq-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Barrel",
+      "title": "YOHANDLE Barrel — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "4 F3D",
+      "archive": "assets/YOHANDLE-Barrel-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка кнопка 25мм - Barrel.f3d",
+        "Ручка скоба 128мм - Barrel.f3d",
+        "Ручка скоба 160мм - Barrel.f3d",
+        "Ручка скоба 96мм - Barrel.f3d"
+      ],
+      "sha256": "e9d7d7de49de4931a0d1a6295e50a120d2a3318bf2faccfaee8be4d3154c9a59",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Barrel-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Baseline",
+      "title": "YOHANDLE Baseline — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "28 F3D",
+      "archive": "assets/YOHANDLE-Baseline-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка 25мм - Baseline Black.f3d",
+        "Ручка-кнопка 25мм - Baseline Gold.f3d",
+        "Ручка-кнопка Т-образная 50мм - Baseline Black.f3d",
+        "Ручка-кнопка Т-образная 50мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 128мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 128мм - Baseline Вlack.f3d",
+        "Ручка-рейлинг 160мм - Baseline Black.f3d",
+        "Ручка-рейлинг 160мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 192мм - Baseline Black.f3d",
+        "Ручка-рейлинг 192мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 224мм - Baseline Black.f3d",
+        "Ручка-рейлинг 224мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 256мм - Baseline Black.f3d",
+        "Ручка-рейлинг 256мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 320мм - Baseline Black.f3d",
+        "Ручка-рейлинг 320мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 416мм - Baseline Black.f3d",
+        "Ручка-рейлинг 416мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 512мм - Baseline Black.f3d",
+        "Ручка-рейлинг 512мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 64мм - Baseline Black.f3d",
+        "Ручка-рейлинг 64мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 672мм - Baseline Black.f3d",
+        "Ручка-рейлинг 672мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 850мм - Baseline Black.f3d",
+        "Ручка-рейлинг 850мм - Baseline Gold.f3d",
+        "Ручка-рейлинг 96мм - Baseline Black.f3d",
+        "Ручка-рейлинг 96мм - Baseline Gold.f3d"
+      ],
+      "sha256": "1834e036c9368c44e6a06df8c312ef2ad64af5c5a3a9f4749378fa420a671790",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Baseline-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Boule",
+      "title": "YOHANDLE Boule — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "4 F3D",
+      "archive": "assets/YOHANDLE-Boule-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка полукружие 64мм - Boule Gold.f3d",
+        "Ручка полукружие 64мм - Boule Graphite.f3d",
+        "Ручка-кнопка 38мм - Boule Gold.f3d",
+        "Ручка-кнопка 38мм - Boule Graphite.f3d"
+      ],
+      "sha256": "d8b8970c8ee79f8bc6277bdd8a65936c6e9a026fedf93549fda2bc67906eb867",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Boule-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Castle",
+      "title": "YOHANDLE Castle — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "8 F3D",
+      "archive": "assets/YOHANDLE-Castle-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка 24мм - Castle V5.f3d",
+        "Ручка-кнопка 25мм - Castle V1.f3d",
+        "Ручка-кнопка 28мм - Castle V3.f3d",
+        "Ручка-кнопка 28мм - Castle V4.f3d",
+        "Ручка-кнопка 30мм - Castle V2.f3d",
+        "Ручка-кнопка 33мм - Castle V6.f3d",
+        "Ручка-рейлинг 128мм - Castle.f3d",
+        "Ручка-рейлинг 96мм - Castle.f3d"
+      ],
+      "sha256": "3b5e46ae0e5276a19c78802d66246ef4db5b34e317fb39fe102b436cf99f622e",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Castle-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Classic",
+      "title": "YOHANDLE Classic — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "8 F3D",
+      "archive": "assets/YOHANDLE-Classic-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка 28мм латунь - Classic Brass.f3d",
+        "Ручка-кнопка 28мм хром - Classic Chrome.f3d",
+        "Ручка-рейлинг 128мм латунь - Classic Brass.f3d",
+        "Ручка-рейлинг 128мм хром - Classic Chrome.f3d",
+        "Ручка-рейлинг 224мм латунь - Classic Brass.f3d",
+        "Ручка-рейлинг 224мм хром - Classic Chrome.f3d",
+        "Ручка-рейлинг 96мм латунь - Classic Brass.f3d",
+        "Ручка-рейлинг 96мм хром - Classic Chrome.f3d"
+      ],
+      "sha256": "a90cd7c7fa93dfa4522913d993c1feda5662f57d840fbeb67c54f464360964dc",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Classic-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Gas",
+      "title": "YOHANDLE Gas — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "6 F3D",
+      "archive": "assets/YOHANDLE-Gas-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-профиль 115мм - Gas.f3d",
+        "Ручка-профиль 120мм - Gas.f3d",
+        "Ручка-профиль 147мм - Gas.f3d",
+        "Ручка-профиль 180мм - Gas.f3d",
+        "Ручка-профиль 213мм - Gas.f3d",
+        "Ручка-профиль 60мм - Gas.f3d"
+      ],
+      "sha256": "8bb2c88a3b4e109d1829f3f1bdf6a172e3b266d1f5a15ad2fb31633eec568355",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Gas-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Glass&Gold",
+      "title": "YOHANDLE Glass&Gold — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "5 F3D",
+      "archive": "assets/YOHANDLE-Glass-and-Gold-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка Т-образная 60мм - Glass&Gold.f3d",
+        "Ручка-рейлинг 128мм - Glass&Gold.f3d",
+        "Ручка-рейлинг 160мм - Glass&Gold.f3d",
+        "Ручка-рейлинг 224мм - Glass&Gold.f3d",
+        "Ручка-рейлинг 96мм - Glass&Gold.f3d"
+      ],
+      "sha256": "93d3bca29d1b2094b89edd8af6b3e94a65e973447d6ba3a0df3e486c71247ede",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Glass-and-Gold-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Gold Bar",
+      "title": "YOHANDLE Gold Bar — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "3 F3D",
+      "archive": "assets/YOHANDLE-Gold-Bar-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка Т-образная 55мм - Gold Bar.f3d",
+        "Ручка скоба 128мм - Gold Bar.f3d",
+        "Ручка скоба 192мм - Gold Bar.f3d"
+      ],
+      "sha256": "144662019d3d9ea4f3b63cec4c3ba7c5cf9fc8ac2f5143d417bc7495f26eb66c",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Gold-Bar-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Icon",
+      "title": "YOHANDLE Icon — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "5 F3D",
+      "archive": "assets/YOHANDLE-Icon-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-рейлинг 1000мм - Icon Brass.f3d",
+        "Ручка-рейлинг 265мм - Icon Brass.f3d",
+        "Ручка-рейлинг 360мм - Icon Brass.f3d",
+        "Ручка-рейлинг 520мм - Icon Brass.f3d",
+        "Ручка-рейлинг 700мм - Icon Brass.f3d"
+      ],
+      "sha256": "09f418320df00cda7a7b001a9c0f28b92e953da17146439a0819bb67aab1162d",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Icon-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Jolie",
+      "title": "YOHANDLE Jolie — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "8 F3D",
+      "archive": "assets/YOHANDLE-Jolie-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Мебельная ручка - Jolie Black (большое кольцо).f3d",
+        "Мебельная ручка - Jolie Black (малое кольцо).f3d",
+        "Мебельная ручка - Jolie Gold (большое кольцо).f3d",
+        "Мебельная ручка - Jolie Gold (малое кольцо).f3d",
+        "Мебельная ручка - Jolie Graphite (большое кольцо).f3d",
+        "Мебельная ручка - Jolie Graphite (малое кольцо).f3d",
+        "Мебельная ручка - Jolie Silver (большое кольцо).f3d",
+        "Мебельная ручка - Jolie Silver (малое кольцо).f3d"
+      ],
+      "sha256": "5cbd20a52ec7c0ed893168b9b071bc70f70c14b8335be35bda96d73b6c6dff70",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Jolie-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Knobs",
+      "title": "YOHANDLE Knobs — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "4 F3D",
+      "archive": "assets/YOHANDLE-Knobs-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка кнопка 30мм - Knobs Black.f3d",
+        "Ручка кнопка 30мм - Knobs Bronze.f3d",
+        "Ручка кнопка 30мм - Knobs Chrome.f3d",
+        "Ручка кнопка 30мм - Knobs Nickel.f3d"
+      ],
+      "sha256": "6ea8ab61273b8c6dca443805506392f6ab379e6b8598ee3ebcd3251b7c6e8b15",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Knobs-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Line",
+      "title": "YOHANDLE Line — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "21 F3D",
+      "archive": "assets/YOHANDLE-Line-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка Т-образная 50мм - Line Brass.f3d",
+        "Ручка Т-образная 50мм - Line Gold.f3d",
+        "Ручка Т-образная 50мм - Line Nickel.f3d",
+        "Ручка кнопка 28мм - Line Brass.f3d",
+        "Ручка кнопка 28мм - Line Gold.f3d",
+        "Ручка кнопка 28мм - Line Nickel.f3d",
+        "Ручка-рейлинг 128мм - Line Brass.f3d",
+        "Ручка-рейлинг 128мм - Line Gold.f3d",
+        "Ручка-рейлинг 128мм - Line Nickel.f3d",
+        "Ручка-рейлинг 160мм - Line Brass.f3d",
+        "Ручка-рейлинг 160мм - Line Gold.f3d",
+        "Ручка-рейлинг 160мм - Line Nickel.f3d",
+        "Ручка-рейлинг 224мм - Line Brass.f3d",
+        "Ручка-рейлинг 224мм - Line Gold.f3d",
+        "Ручка-рейлинг 224мм - Line Nickel.f3d",
+        "Ручка-рейлинг 320мм - Line Brass.f3d",
+        "Ручка-рейлинг 320мм - Line Gold.f3d",
+        "Ручка-рейлинг 320мм - Line Nickel.f3d",
+        "Ручка-рейлинг 96мм - Line Brass.f3d",
+        "Ручка-рейлинг 96мм - Line Gold.f3d",
+        "Ручка-рейлинг 96мм - Line Nickel.f3d"
+      ],
+      "sha256": "1d1e80837aaf2265f8ce7dffa87d16da13d8a35a8762fb351cdf95a560be4df4",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Line-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Moon",
+      "title": "YOHANDLE Moon — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "2 F3D",
+      "archive": "assets/YOHANDLE-Moon-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка полукружие 100мм - Moon.f3d",
+        "Ручка полукружие 75мм - Moon.f3d"
+      ],
+      "sha256": "6f70170ab6445c923ca8ca743754fd8fe1e07f044d2affde67f776aa330ab567",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Moon-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Optimal",
+      "title": "YOHANDLE Optimal — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "20 F3D",
+      "archive": "assets/YOHANDLE-Optimal-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка накладная 498мм - Optimal Graphite.f3d",
+        "Ручка накладная 598мм - Optimal Graphite.f3d",
+        "Ручка-профиль 128мм - Optimal Black.f3d",
+        "Ручка-профиль 128мм - Optimal Dark Gold.f3d",
+        "Ручка-профиль 128мм - Optimal Gold.f3d",
+        "Ручка-профиль 128мм - Optimal Graphite.f3d",
+        "Ручка-профиль 192мм - Optimal Black.f3d",
+        "Ручка-профиль 192мм - Optimal Dark Gold.f3d",
+        "Ручка-профиль 192мм - Optimal Gold.f3d",
+        "Ручка-профиль 192мм - Optimal Graphite.f3d",
+        "Ручка-профиль 320мм - Optimal Black.f3d",
+        "Ручка-профиль 320мм - Optimal Dark Gold.f3d",
+        "Ручка-профиль 320мм - Optimal Gold.f3d",
+        "Ручка-профиль 320мм - Optimal Graphite.f3d",
+        "Ручка-профиль 498мм - Optimal Black.f3d",
+        "Ручка-профиль 498мм - Optimal Dark Gold.f3d",
+        "Ручка-профиль 498мм - Optimal Gold.f3d",
+        "Ручка-профиль 598мм - Optimal Black.f3d",
+        "Ручка-профиль 598мм - Optimal Dark Gold.f3d",
+        "Ручка-профиль 598мм - Optimal Gold.f3d"
+      ],
+      "sha256": "448a297588a072420f7a5f35c114954039fdefeb79c740dd77efb8b1b5e54c4c",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Optimal-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Profile",
+      "title": "YOHANDLE Profile — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "44 F3D",
+      "archive": "assets/YOHANDLE-Profile-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-профиль 1000мм - Profile Black.f3d",
+        "Ручка-профиль 1000мм - Profile Gold.f3d",
+        "Ручка-профиль 1000мм - Profile Steel.f3d",
+        "Ручка-профиль 1200мм - Profile Black.f3d",
+        "Ручка-профиль 1200мм - Profile Gold.f3d",
+        "Ручка-профиль 1200мм - Profile Steel.f3d",
+        "Ручка-профиль 120мм - Profile Black.f3d",
+        "Ручка-профиль 120мм - Profile Gold.f3d",
+        "Ручка-профиль 120мм - Profile Graphite.f3d",
+        "Ручка-профиль 1500мм - Profile Black.f3d",
+        "Ручка-профиль 1500мм - Profile Gold.f3d",
+        "Ручка-профиль 1500мм - Profile Steel.f3d",
+        "Ручка-профиль 150мм - Profile Black.f3d",
+        "Ручка-профиль 150мм - Profile Bronze.f3d",
+        "Ручка-профиль 150мм - Profile Gold.f3d",
+        "Ручка-профиль 150мм - Profile Graphite.f3d",
+        "Ручка-профиль 1800мм - Profile Graphite.f3d",
+        "Ручка-профиль 200мм - Profile Black.f3d",
+        "Ручка-профиль 200мм - Profile Gold.f3d",
+        "Ручка-профиль 200мм - Profile Graphite.f3d",
+        "Ручка-профиль 300мм - Profile Black.f3d",
+        "Ручка-профиль 300мм - Profile Gold.f3d",
+        "Ручка-профиль 300мм - Profile Graphite.f3d",
+        "Ручка-профиль 400мм - Profile Black.f3d",
+        "Ручка-профиль 400мм - Profile Bronze.f3d",
+        "Ручка-профиль 400мм - Profile Gold.f3d",
+        "Ручка-профиль 400мм - Profile Graphite.f3d",
+        "Ручка-профиль 500мм - Profile Black.f3d",
+        "Ручка-профиль 500мм - Profile Bronze.f3d",
+        "Ручка-профиль 500мм - Profile Gold.f3d",
+        "Ручка-профиль 500мм - Profile Graphite.f3d",
+        "Ручка-профиль 600мм - Profile Black.f3d",
+        "Ручка-профиль 600мм - Profile Bronze.f3d",
+        "Ручка-профиль 600мм - Profile Chrome.f3d",
+        "Ручка-профиль 600мм - Profile Gold.f3d",
+        "Ручка-профиль 600мм - Profile Graphite.f3d",
+        "Ручка-профиль 800мм - Profile Black.f3d",
+        "Ручка-профиль 800мм - Profile Chrome.f3d",
+        "Ручка-профиль 800мм - Profile Gold.f3d",
+        "Ручка-профиль 800мм - Profile Graphite.f3d",
+        "Ручка-профиль 80мм - Profile Black.f3d",
+        "Ручка-профиль 80мм - Profile Bronze.f3d",
+        "Ручка-профиль 80мм - Profile Gold.f3d",
+        "Ручка-профиль 80мм - Profile Graphite.f3d"
+      ],
+      "sha256": "3280f55b754ded508d68e699c7d964c4428731efcdfbd171d295811be4757569",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Profile-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Reed",
+      "title": "YOHANDLE Reed — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "8 F3D",
+      "archive": "assets/YOHANDLE-Reed-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка полукружие 190мм - Reed Black Matt.f3d",
+        "Ручка полукружие 190мм - Reed Black.f3d",
+        "Ручка полукружие 190мм - Reed Gold.f3d",
+        "Ручка полукружие 190мм - Reed Graphite.f3d",
+        "Ручка полукружие 320мм - Reed Black Matt.f3d",
+        "Ручка полукружие 320мм - Reed Black.f3d",
+        "Ручка полукружие 320мм - Reed Gold.f3d",
+        "Ручка полукружие 320мм - Reed Graphite.f3d"
+      ],
+      "sha256": "f239d49d05868f3252212dae70cb300862e7b1bb1c8c033a1525d27d3b905188",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Reed-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Refrined",
+      "title": "YOHANDLE Refrined — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "10 F3D",
+      "archive": "assets/YOHANDLE-Refrined-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка 26мм - Refrined Графит.f3d",
+        "Ручка-кнопка 26мм - Refrined Медь.f3d",
+        "Ручка-скоба 128мм - Refrined Графит.f3d",
+        "Ручка-скоба 128мм - Refrined Медь.f3d",
+        "Ручка-скоба 192мм - Refrined Графит.f3d",
+        "Ручка-скоба 192мм - Refrined Медь.f3d",
+        "Ручка-скоба 320мм - Refrined Графит.f3d",
+        "Ручка-скоба 320мм - Refrined Медь.f3d",
+        "Ручка-скоба 96мм - Refrined Графит.f3d",
+        "Ручка-скоба 96мм - Refrined Медь.f3d"
+      ],
+      "sha256": "9250a57908f912292c3cb70bf62ae5000cc0ac269239523517a9a07cf464ce00",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Refrined-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Rounded",
+      "title": "YOHANDLE Rounded — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "11 F3D",
+      "archive": "assets/YOHANDLE-Rounded-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Накладная ручка 1000мм - Rounded Brushed Gold.f3d",
+        "Накладная ручка 1000мм - Rounded Brushed Graphite.f3d",
+        "Накладная ручка 128мм - Rounded Black.f3d",
+        "Накладная ручка 128мм - Rounded Gold.f3d",
+        "Накладная ручка 128мм - Rounded Nickel.f3d",
+        "Накладная ручка 192мм - Rounded Black.f3d",
+        "Накладная ручка 192мм - Rounded Gold.f3d",
+        "Накладная ручка 192мм - Rounded Nickel.f3d",
+        "Накладная ручка 96мм - Rounded Black.f3d",
+        "Накладная ручка 96мм - Rounded Gold.f3d",
+        "Накладная ручка 96мм - Rounded Nickel.f3d"
+      ],
+      "sha256": "2d8863a6c4878fd62d65eb9026c96cfc87cf8e6b53edfda6a023a8440a8a8700",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Rounded-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "S-Circle",
+      "title": "YOHANDLE S-Circle — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "6 F3D",
+      "archive": "assets/YOHANDLE-S-Circle-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка полукружие 100мм - S-circle Black.f3d",
+        "Ручка полукружие 100мм - S-circle Gold.f3d",
+        "Ручка полукружие 150мм - S-circle Black.f3d",
+        "Ручка полукружие 150мм - S-circle Gold.f3d",
+        "Ручка полукружие 80мм - S-circle Black.f3d",
+        "Ручка полукружие 80мм - S-circle Gold.f3d"
+      ],
+      "sha256": "9ab85ed6842f86d7395f13d9477376bf1d3cc9129a952bb8454d5ebc3b3f0f7b",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-S-Circle-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Side",
+      "title": "YOHANDLE Side — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "2 F3D",
+      "archive": "assets/YOHANDLE-Side-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка скоба 192мм - Side.f3d",
+        "Ручка скоба 600мм - Side.f3d"
+      ],
+      "sha256": "e6c30d37fadeb9d3917272ed86855f8dd75972b2b19a1d9bb7e23049c10003a5",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Side-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "SOHO",
+      "title": "YOHANDLE SOHO — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "15 F3D",
+      "archive": "assets/YOHANDLE-SOHO-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка кнопка 30мм - Soho Black.f3d",
+        "Ручка кнопка 30мм - Soho Bronze.f3d",
+        "Ручка кнопка 30мм - Soho Gold.f3d",
+        "Ручка кнопка 35мм - Soho Black.f3d",
+        "Ручка кнопка 35мм - Soho Bronze.f3d",
+        "Ручка кнопка 35мм - Soho Gold.f3d",
+        "Ручка-рейлинг 128мм - Soho Black.f3d",
+        "Ручка-рейлинг 128мм - Soho Bronze.f3d",
+        "Ручка-рейлинг 128мм - Soho Gold.f3d",
+        "Ручка-рейлинг 192мм - Soho Black.f3d",
+        "Ручка-рейлинг 192мм - Soho Bronze.f3d",
+        "Ручка-рейлинг 192мм - Soho Gold.f3d",
+        "Ручка-рейлинг 256мм - Soho Black.f3d",
+        "Ручка-рейлинг 256мм - Soho Bronze.f3d",
+        "Ручка-рейлинг 256мм - Soho Gold.f3d"
+      ],
+      "sha256": "77b04bf953da0347fba432bd33203ec5e72f167695c4eaa9c15521ccb86e7614",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-SOHO-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Stripes",
+      "title": "YOHANDLE Stripes — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "15 F3D",
+      "archive": "assets/YOHANDLE-Stripes-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка Т-образная 50мм - Stripes Steel.f3d",
+        "Ручка-кнопка Т-образная 55мм - Stripes Black.f3d",
+        "Ручка-кнопка Т-образная 55мм - Stripes Gold.f3d",
+        "Ручка-кнопка Т-образная 55мм - Stripes Silver.f3d",
+        "Ручка-рейлинг 128мм - Stripes Black.f3d",
+        "Ручка-рейлинг 128мм - Stripes Gold.f3d",
+        "Ручка-рейлинг 128мм - Stripes Silver.f3d",
+        "Ручка-рейлинг 128мм - Stripes Steel.f3d",
+        "Ручка-рейлинг 160мм - Stripes Black.f3d",
+        "Ручка-рейлинг 160мм - Stripes Gold.f3d",
+        "Ручка-рейлинг 160мм - Stripes Silver.f3d",
+        "Ручка-рейлинг 160мм - Stripes Steel.f3d",
+        "Ручка-рейлинг 96мм - Stripes Black.f3d",
+        "Ручка-рейлинг 96мм - Stripes Gold.f3d",
+        "Ручка-рейлинг 96мм - Stripes Silver.f3d"
+      ],
+      "sha256": "ca8dbf98b572e3422e411153434f7e0e3c60f663ec87d20d8dd8709ec0aec6cf",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Stripes-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Whip",
+      "title": "YOHANDLE Whip — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "6 F3D",
+      "archive": "assets/YOHANDLE-Whip-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Кожаная ручка 128мм - Whip Black.f3d",
+        "Кожаная ручка 128мм - Whip Brown.f3d",
+        "Кожаная ручка 128мм - Whip Dark Brown.f3d",
+        "Кожаная ручка-капля 60мм - Whip Black.f3d",
+        "Кожаная ручка-капля 60мм - Whip Brown.f3d",
+        "Кожаная ручка-капля 60мм - Whip Dark Brown.f3d"
+      ],
+      "sha256": "d703afd6e35e364146e682d989d0c4c70948d35095959bff12c39a62d20a2fbc",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Whip-Furniture-Handles-BASIS-Mebelshchik.zip"
+    },
+    {
+      "collection": "Wood",
+      "title": "YOHANDLE Wood — Мебельные ручки для БАЗИС-Мебельщик · F3D",
+      "formats": "10 F3D",
+      "archive": "assets/YOHANDLE-Wood-Furniture-Handles-BASIS-Mebelshchik.zip",
+      "files": [
+        "Ручка-кнопка Т-образная 60мм - Wood Brown.f3d",
+        "Ручка-кнопка Т-образная 60мм - Wood Dark Brown.f3d",
+        "Ручка-рейлинг 128мм - Wood Brown.f3d",
+        "Ручка-рейлинг 128мм - Wood Dark Brown.f3d",
+        "Ручка-рейлинг 160мм - Wood Brown.f3d",
+        "Ручка-рейлинг 160мм - Wood Dark Brown.f3d",
+        "Ручка-рейлинг 224мм - Wood Brown.f3d",
+        "Ручка-рейлинг 224мм - Wood Dark Brown.f3d",
+        "Ручка-рейлинг 96мм - Wood Brown.f3d",
+        "Ручка-рейлинг 96мм - Wood Dark Brown.f3d"
+      ],
+      "sha256": "914e7406a13499423a11879e2811f9c791cd3b29cc8e8e4b4ed7a10b7170ca20",
+      "download_url": "https://raw.githubusercontent.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/main/assets/YOHANDLE-Wood-Furniture-Handles-BASIS-Mebelshchik.zip"
+    }
+  ],
+  "shared_resources": "assets/YOHANDLE-Common-Furniture-Handles-BASIS-Mebelshchik.zip",
+  "license": "YOHANDLE 3D Content License 1.0",
+  "license_url": "https://github.com/mustafin-artem/YOHANDLE-BASIS-Mebelshchik-Furniture-Handles/blob/main/LICENSE.md"
+}
